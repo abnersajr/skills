@@ -9,5 +9,5 @@ These skills help you understand and document existing codebases so you can re-i
 - **code-to-prd** — Reverse-engineer a codebase, feature, or folder into a Product Requirements Document. Captures business logic, domain rules, and decisions — implementation-agnostic, so you can re-write in any framework or language.
 
   ```
-  npx skills@latest add abner/skills/code-to-prd
+  npx skills@latest add abnersajr/skills/code-to-prd
   ```
